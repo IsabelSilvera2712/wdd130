@@ -95,7 +95,7 @@ header {
     align-items: center;
     gap: 2rem;
     padding: 1rem 2rem;
-    background-color: #fff;
+    background-color: var(--accent1-color);
 }
 
 nav {
@@ -119,14 +119,14 @@ header nav {
 }
 
 header nav a {
-    color: var(--color-white);
+    color: var(--primary-color);
     text-decoration: none;
     font-weight: 600;
 }
 
 header nav a:hover,
 header nav a:focus-visible {
-    color: var(--accent1-color);
+    color: var(--accent2-color);
 }
 
 .history {
@@ -313,14 +313,6 @@ footer .socialmedia img {
     width: 100px;
     height: 80px;
     object-fit: cover;
-}
-
-header {
-    background-color: var(--accent1-color);
-}
-
-header nav a {
-    color: var(--color-text);
 }
 
 @media (max-width: 700px) {
